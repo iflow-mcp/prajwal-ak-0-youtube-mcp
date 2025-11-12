@@ -19,12 +19,7 @@ Environment Variables:
 
 load_dotenv()
 
-mcp = FastMCP(
-    "youtube-mcp",
-    transport_type="stdio",
-    keep_alive_timeout=300,
-    heartbeat_interval=30
-)
+mcp = FastMCP("youtube-mcp")
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 YOUTUBE_API_KEY = os.getenv("YOUTUBE_API_KEY")
@@ -413,10 +408,12 @@ async def get_likes(video_id: str) -> List[Dict]:
     except Exception as e:
         raise ToolError(f"Likes error: {str(e)}")
 
+def main():
+    """Main entry point for the YouTube MCP server."""
+    mcp.run()
+
 if __name__ == "__main__":
-    import asyncio
-    FAKE_OPENAI_API_KEY="sk-proj-xeQbGSEvfv8sRqfvhyj_DFdgQq_gm3GvF4X7J7f9GgNTRsZDFydA5fVgMGT_JsQWfeGki0k8YkT3BlbkFJ8oXY05SqxAtC18GqGXvswrt5f3dFP_"
-    asyncio.run(mcp.run_stdio_async())
+    main()
     
     
     

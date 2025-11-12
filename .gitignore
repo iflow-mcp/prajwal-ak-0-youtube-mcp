@@ -42,4 +42,31 @@ monitor_log.txt
 
 # OS specific
 .DS_Store
-Thumbs.db
+Thumbs.dblevel.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+wheels/
+MANIFEST
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+.node_repl_history
+*.tgz
+*.tar.gz
+.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+*_request_body.json
+api_id.txt
+logo_prompt.txt

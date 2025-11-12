@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "youtube-mcp"
+name = "iflow-mcp_youtube-mcp"
 version = "0.1.0"
 description = "YouTube MCP Server for video analysis with Gemini AI"
 readme = "README.md"
@@ -27,6 +27,9 @@ dependencies = [
     "youtube-transcript-api",
     "python-dotenv",
 ]
+
+[project.scripts]
+youtube-mcp = "main:main"
 
 [project.urls]
 "Homepage" = "https://github.com/Prajwal-ak-0/youtube-mcp"
